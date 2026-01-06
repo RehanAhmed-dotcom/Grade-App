@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "288391080693",
+    "project_id": "grade-6e378",
+    "storage_bucket": "grade-6e378.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:288391080693:android:811fb3c3d416b5ae4d33bc",
+        "android_client_info": {
+          "package_name": "com.gradeapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuUSyTMjNBW_96p0I6DzY5X5tYkBqbPeI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

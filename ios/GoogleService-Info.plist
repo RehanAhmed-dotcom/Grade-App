@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyCWlraLrQk5-kZZWtQ4ZVqW-CxV4pJChPw</string>
+	<key>GCM_SENDER_ID</key>
+	<string>288391080693</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>org.reactjs.native.example.gradeApp</string>
+	<key>PROJECT_ID</key>
+	<string>grade-6e378</string>
+	<key>STORAGE_BUCKET</key>
+	<string>grade-6e378.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:288391080693:ios:e2567905bf6f6a784d33bc</string>
+	<key>DATABASE_URL</key>
+	<string>https://grade-6e378-default-rtdb.firebaseio.com</string>
+</dict>
+</plist>
